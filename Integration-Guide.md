@@ -1,5 +1,3 @@
-# Integration Guide
-
 ## Step 1.
 Copy DotzuX.framework to the root directory of your project in Finder.
 
