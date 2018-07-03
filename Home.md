@@ -2,4 +2,4 @@
   <img src ="https://raw.githubusercontent.com/DotzuX/DotzuX/master/pic/logo.png"/>
 </p>
 
-Welcome to the DotzuX wiki!
+Welcome to the DebugWidget wiki!
