@@ -1,1 +1,1 @@
-Welcome to the DebugWidget wiki!
+Welcome to the CocoaDebug wiki!
