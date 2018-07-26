@@ -36,7 +36,7 @@ Select the Build Phases tab and add a new Run Script phase. Paste in the followi
     export CocoaDebug_FILENAME="CocoaDebug.framework"
     export CocoaDebug_PATH="${SRCROOT}/${CocoaDebug_FILENAME}"
 	
-    [ "${CONFIGURATION}" != "Debug" && "${CONFIGURATION}" != "Test" ] && exit 0
+    [ "${CONFIGURATION}" != "Debug" ] && exit 0
 	
     if [ -d "${CocoaDebug_PATH}" ]; then
     "${CocoaDebug_PATH}/copy_and_codesign.sh"
