@@ -1,5 +1,5 @@
 ## Step 1.
-Copy CocoaDebug.framework to the root directory of your project in Finder.
+Copy `CocoaDebug.framework` to the root directory of your project in Finder.
 
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/1.png)
 
