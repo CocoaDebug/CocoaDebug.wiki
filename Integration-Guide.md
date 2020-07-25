@@ -3,7 +3,7 @@ Copy `CocoaDebug.framework` to the root directory of your project in Finder.
 
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/1.png)
 
-> Note: If integrated by Carthage, don't need to do this. Just check here:<br>
+> Note: If integrated by `Carthage`, don't need to do this. Just check here:<br>
 > `YourProjectFolder/Carthage/Build/iOS/CocoaDebug.framework`
 	
 ## Step 2.
@@ -13,7 +13,7 @@ Select the Build Settings tab and add the following to the Debug configuration o
 	
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/2.png)
 
-> Note: If integrated by Carthage, use this instead:<br>
+> Note: If integrated by `Carthage`, use this instead:<br>
 > `$(inherited) $(SRCROOT)/Carthage/Build/iOS`
 
 ## Step 3.
@@ -44,5 +44,5 @@ Select the Build Phases tab and add a new Run Script phase. Paste in the followi
 	
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/5.png)
 	
-> Note: If integrated by Carthage, use this instead in line 2:<br>
+> Note: If integrated by `Carthage`, use this instead in line 2:<br>
 > `export CocoaDebug_PATH="${SRCROOT}/Carthage/Build/iOS/${CocoaDebug_FILENAME}"`
