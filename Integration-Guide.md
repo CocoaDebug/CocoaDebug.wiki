@@ -10,9 +10,6 @@ Select the Build Settings tab and add the following to the Debug configuration o
 	
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/2.png)
 
-> Note: If integrated by `Carthage`, use this instead:<br>
-> `$(inherited) $(SRCROOT)/Carthage/Build/iOS`
-
 ## Step 3.
 Still in the Build Settings tab, add the following to the Debug configuration of the Other Linker Flags (`OTHER_LDFLAGS`) setting:
 
@@ -40,6 +37,3 @@ Select the Build Phases tab and add a new Run Script phase. Paste in the followi
     fi
 	
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/5.png)
-	
-> Note: If integrated by `Carthage`, use this instead in line 2:<br>
-> `export CocoaDebug_PATH="${SRCROOT}/Carthage/Build/iOS/${CocoaDebug_FILENAME}"`
