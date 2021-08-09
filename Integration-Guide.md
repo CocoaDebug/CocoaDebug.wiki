@@ -2,9 +2,6 @@
 Copy `CocoaDebug.framework` to the root directory of your project in Finder.
 
 ![](https://raw.githubusercontent.com/CocoaDebug/CocoaDebug/master/pic/1.png)
-
-> Note: If integrated by `Carthage`, don't need to do this. Just check here:<br>
-> `YourProjectFolder/Carthage/Build/iOS/CocoaDebug.framework`
 	
 ## Step 2.
 Select the Build Settings tab and add the following to the Debug configuration of the Framework Search Paths (`FRAMEWORK_SEARCH_PATHS`) setting:
